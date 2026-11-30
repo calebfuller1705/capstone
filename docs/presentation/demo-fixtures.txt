@@ -1,0 +1,10 @@
+Pre-Staged Demo URLs (Copy-Paste Only — Never Type Live)
+
+Step 2 (Safe Public URL — FR-INP-01, FR-EVAL-02):
+https://example.com
+
+Step 4 (SSRF Intranet Block — FR-EVAL-01, NFR-SEC-01):
+http://127.0.0.1:8000/admin
+
+Step 5 (2,050-Char Boundary Overflow — FR-INP-03, DEF-001):
+https://example.com/""" + ("a" * 2030) + "\n"
