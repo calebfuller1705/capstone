@@ -28,3 +28,6 @@ Desktop.ini
 # Logs and Databases
 *.log
 *.sqlite3
+
+# Large offline demo fallback recording (kept locally at 281 MB)
+docs/presentation/*.mp4
