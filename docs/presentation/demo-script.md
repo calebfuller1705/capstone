@@ -39,3 +39,15 @@ Never apologize twice. State the cause once, show the evidence, and move on.
 - **Actual Elapsed Time:** `2:11` (131 seconds vs. 250 seconds scripted / 390 seconds total demo budget)
 
 - **Step Overruns & Fix:** On the initial unscripted pass, Step 5 failed and stalled because constructing an inline PowerShell JSON payload with string multiplication (`'a'*2030`) caused command quoting errors and Windows execution policy blocked an unsigned `.ps1` file. Replacing live command typing with pre-staged copy-paste strings in `docs/presentation/demo-fixtures.txt` and a deterministic Python probe script (`docs/presentation/run_demo_probes.py`) eliminated all typing friction and brought the full six-step run down to `2:11` with zero errors.
+
+## Offline Fallback Recording Log
+- **Link:** https://drive.google.com/file/d/1RMaxxK8qXB9izvDkGvi1i7-W9G9njj88/view?usp=sharing
+- **Total Duration:** `4:39` (`279 seconds` — within the `390-second` / `6.5-minute` demo budget)
+- **Offline Playback Verification:** Tested end-to-end with Wi-Fi / network access disabled; video and voice narration played smoothly without network dependency.
+- **Step Timestamp Reference (`4:39` Recording):**
+  - Step 1 (Landing Screen): `00:00–00:40`
+  - Step 2 (`https://example.com` CLEAN Verdict): `00:40–01:40`
+  - Step 3 (`example.com` Missing-Protocol Error): `01:40–02:25`
+  - Step 4 (`http://127.0.0.1:8000/admin` SSRF Block): `02:25–03:15`
+  - Step 5 (2,050-Char Boundary Probe): `03:15–04:00`
+  - Step 6 (`/health` Zero-Persistence Check): `04:00–04:39`

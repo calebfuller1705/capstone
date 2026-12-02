@@ -1,0 +1,30 @@
+1,Hook,1.5,2.0,over-explained project context (+0.5 min)
+1,Problem,3.0,2.5,tight problem framing
+1,Scope,2.5,2.5,on target
+1,Architecture,3.0,2.5,clean walkthrough
+1,Decisions,3.0,3.0,on target
+1,Demo,6.5,6.0,smooth scripted run (-0.5 min)
+1,Evidence,3.5,3.5,on target
+1,Not done,1.5,2.0,spent extra time explaining CR-003/CR-005 (+0.5 min)
+1,Lessons,2.0,1.0,compressed to make up earlier drift
+1,Questions,3.5,3.5,reserved Q&A block
+2,Hook,1.5,1.5,trimmed intro to one-liner; on target
+2,Problem,3.0,2.5,clean framing
+2,Scope,2.5,3.0,expanded on deferred backlog items (+0.5 min)
+2,Architecture,3.0,2.5,concise component overview
+2,Decisions,3.0,3.0,on target
+2,Demo,6.5,6.0,consistent 6.0 min execution
+2,Evidence,3.5,3.0,tighter metric readout
+2,Not done,1.5,1.5,cut extra narrative; hit 1.5 min target
+2,Lessons,2.0,0.0,exercised run-sheet CUT rule to protect Q&A buffer
+2,Questions,3.5,3.5,reserved Q&A block
+3,Hook,1.5,1.5,on target
+3,Problem,3.0,3.0,on target
+3,Scope,2.5,2.5,tightened backlog deferral phrasing; on target
+3,Architecture,3.0,3.0,on target
+3,Decisions,3.0,3.0,on target
+3,Demo,6.5,6.0,0.5 min buffer remaining
+3,Evidence,3.5,3.5,on target
+3,Not done,1.5,1.5,on target
+3,Lessons,2.0,2.0,restored full lessons & next-240-hours handoff
+3,Questions,3.5,3.5,reserved Q&A block
