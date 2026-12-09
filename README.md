@@ -8,10 +8,14 @@ Corporate employees, IT helpdesk staff, and security reviewers frequently encoun
 - **Status:** Working (`v1.0.1` release). End-to-end URL safety scanner with VirusTotal v3 integration, zero-persistence SSRF guard, full fault degradation, clean-clone verification (`71/71` tests green), and Keep a Changelog release notes.
 - **What it does not do:** No database persistence, user accounts, or historical scan logs (strictly stateless per privacy constraint `CON-04`); no recursive redirect unshortening for shortened links (`bit.ly`/`tinyurl`, deferred via `CR-003` to `docs/backlog.md` item `B-01` for `v1.1`).
 
-## Current Status (Milestone 16)
-- **Shipped:** Full `v1.0.1` release package (`src/`, 71 automated tests across `tests/`, complete requirements/architecture/ADR/runbook/handoff/retrospective documentation, and presentation materials under `docs/presentation/`).
-- **Cut / Deferred:** `FR-EVAL-03` (shortened URL unshortening, `B-01`) and `FR-SYS-02` (opt-in disk audit logging, `B-04`) deferred to `v1.1` per `CON-04` and `docs/presentation/not-done.md`.
-- **Known Gaps:** None on Must requirements (all 17 Must FRs and Must NFRs verified).
+## Final Submission Block
+Repository:   https://github.com/calebfuller1705/capstone
+Tag:          v1.0.1
+Commit SHA:   a445b8227ad752b4b2114d33190d67dce47d52c1
+Access:       public
+Verified on:  Windows 11 / Python 3.12 - clean-machine test 2026-12-09, tester Jacob
+Known gaps:   none (all 17 Must FRs and Must NFRs verified; deferred Should items FR-EVAL-03 and FR-SYS-02 tracked in docs/backlog.md)
+Integrity:    I confirm that all code, tests, and documentation in this repository represent my own work, that every AI-assisted step is logged and verified in docs/ai-usage.md, and that no secrets or fabricated test outputs are included. — Caleb Fuller, 2026-12-09
 
 ---
 

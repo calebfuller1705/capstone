@@ -8,12 +8,12 @@ This document tracks all identified defects across verification and testing. Eve
 | ID | Title | Req | Sev | Pri | Found by | Status | Fix commit | Regression test |
 |---|---|---|---|---|---|---|---|---|
 | DEF-001 | ScanRequest schema accepts boundary overflows and invalid schemes | FR-INP-02, FR-INP-03 | S2 | P1 | test_url_validation.py | Fixed | (recorded) | tests/unit/test_url_validation.py::test_tc_inp_03_url_length_exceeds_2048 |
-| DEF-002 | Unstripped whitespace causes false 404 cache misses in VirusTotal | FR-INP-04 | S2 | P1 | Rep 8 Triage | Open | — | Pending test_whitespace_normalization |
-| DEF-003 | Upstream socket timeout raises uncaught 500 error instead of 504 | FR-API-02, FR-6 | S2 | P1 | test_vt_contracts.py | Open | — | tests/integration/test_vt_contracts.py::test_failure_path_timeout |
+| DEF-002 | Unstripped whitespace causes false 404 cache misses in VirusTotal | FR-INP-04 | S2 | P1 | Rep 8 Triage | Fixed | v0.9.0-rc.1 | tests/unit/test_url_validation.py::test_tc_inp_04_whitespace_stripped |
+| DEF-003 | Upstream socket timeout raises uncaught 500 error instead of 504 | FR-API-02, FR-6 | S2 | P1 | test_vt_contracts.py | Fixed | v0.9.0-rc.1 | tests/integration/test_vt_contracts.py::test_failure_path_timeout |
 | DEF-004 | Latency metric includes client transfer time rather than execution time | FR-5 | S3 | P3 | Code inspection | Open | — | Workaround documented; deferred |
-| DEF-005 | URL input field lacks an explicit accessible <label> element | NFR-ACC-03 | S2 | P2 | DOM inspection | Open | — | Workaround documented; deferred |
-| DEF-006 | Safe badge text contrast is 3.8:1 against light-green background | NFR-ACC-04 | S3 | P3 | DevTools contrast tool | Open | — | Workaround documented; deferred |
-| DEF-007 | Copy-to-clipboard button fails silently on non-HTTPS origins | FR-ACT-01 | S3 | P3 | Manual browser audit | Open | — | Workaround documented; deferred |
+| DEF-005 | URL input field lacks an explicit accessible <label> element | NFR-ACC-03 | S2 | P2 | DOM inspection | Fixed | v0.9.0-rc.1 | tests/integration/test_frontend_dom.py::test_accessible_url_label |
+| DEF-006 | Safe badge text contrast is 3.8:1 against light-green background | NFR-ACC-04 | S3 | P3 | DevTools contrast tool | Fixed | v0.9.0-rc.1 | tests/integration/test_frontend_dom.py::test_badge_contrast_classes |
+| DEF-007 | Copy-to-clipboard button fails silently on non-HTTPS origins | FR-ACT-01 | S3 | P3 | Manual browser audit | Fixed | v0.9.0-rc.1 | tests/integration/test_frontend_dom.py::test_copy_button_feedback |
 | DEF-008 | Completion timestamp displays local server time instead of UTC ISO-8601 | FR-DASH-03 | S4 | P4 | Exploratory audit | Open | — | Workaround documented; deferred |
 
 
