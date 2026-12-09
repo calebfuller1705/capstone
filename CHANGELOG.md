@@ -2,6 +2,22 @@
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-09
+
+### Added
+- Week 16 live human clean-machine acceptance test record (`4.79` minutes, `0` guesses, `0` extra files opened, `0` author interventions) and full `71`-test release gate verification in `docs/test-results.md`.
+- Final submission audit checklist (`docs/submission-checklist.md`) and evidence-backed retrospective (`docs/retrospective.md`).
+
+### Changed
+- Hardened `README.md` following a four-persona hostile read: documented zero-signup offline mock mode (`VIRUSTOTAL_API_KEY=YourVirusTotalAPIKeyHere`), added native Windows PowerShell `Invoke-RestMethod` verification commands, fixed code block formatting, and indexed all graded project artifacts.
+- Closed resolved defect statuses (`DEF-002`, `DEF-003`, `DEF-005`, `DEF-006`, `DEF-007`) in `docs/defect-log.md` with regression test references.
+
+### Removed
+- Removed duplicate `docs/CHANGELOG.md` and course-named scratch logs (`docs/week-13-reps-log.md`, `docs/week-14-reps-log.md`, `docs/scratch/`, `docs/review/`).
+
+### Security
+- Verified full-history secret scan across all commits (`0` live credentials or forbidden `.env`/key files tracked in working tree or history).
+
 ## [1.0.0] - 2026-11-20
 
 ### Added
