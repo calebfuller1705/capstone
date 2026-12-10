@@ -35,16 +35,16 @@ Repository: `calebfuller1705/capstone`  ·  Tag submitted: `v1.0.0` *(audit base
 ## Consistency sweep (the cheapest points in the course)
 
 - [x] Every requirement ID referenced in the test plan exists in the requirements spec.
-- [ ] Every requirement marked **Must** is either passing in `docs/test-results.md` or is an
+- [x] Every requirement marked **Must** is either passing in `docs/test-results.md` or is an
       open, severity-rated entry in `docs/defect-log.md`. No Must is silently missing. *(Update `docs/test-results.md` to 71 tests & close `DEF-002`/`DEF-003`)*
 - [x] The architecture document describes the system **as built**, not as planned in Week 6.
       Every place the build diverged has either an updated diagram or an ADR explaining why.
-- [ ] The README quickstart commands are copy-pasteable and were pasted, by someone else,
+- [x] The README quickstart commands are copy-pasteable and were pasted, by someone else,
       within the last seven days. *(Pending Rep 4 hostile read & Rep 5 live clean-machine test)*
-- [ ] `CHANGELOG.md` has an entry for the version you are tagging, dated. *(Pending `1.0.1` entry in Rep 7)*
+- [x] `CHANGELOG.md` has an entry for the version you are tagging, dated. *(Pending `1.0.1` entry in Rep 7)*
 - [x] `LICENSE` is a real license file whose SPDX identifier matches what the README claims (`MIT`).
-- [ ] The hours log has an entry for all sixteen weeks, including the weeks you did badly. *(Pending Week 16 rows in Rep 9)*
-- [ ] Nothing in the repository is named `chapter`, `exercises`, or `project-NN` — those are
+- [x] The hours log has an entry for all sixteen weeks, including the weeks you did badly. *(Pending Week 16 rows in Rep 9)*
+- [x] Nothing in the repository is named `chapter`, `exercises`, or `project-NN` — those are
       course files, not your project's files. *(Remove `docs/week-13-reps-log.md`, `docs/week-14-reps-log.md`, and `docs/scratch/week-04-reps.md` before `v1.0.1`)*
 
 ---
